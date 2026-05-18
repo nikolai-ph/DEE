@@ -1,0 +1,48 @@
+body {
+    background: #f3f6fb;
+    min-height: 100vh;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.page-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 15px;
+}
+
+.form-card {
+    max-width: 520px;
+    margin: 35px auto;
+}
+
+.main-card,
+.bid-card {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.hero-box {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    color: white;
+    border-radius: 22px;
+    padding: 35px;
+    margin-bottom: 25px;
+}
+
+.footer {
+    padding: 20px 0;
+    text-align: center;
+    color: #6c757d;
+}
+
+.status-links a {
+    margin: 3px;
+}
+
+textarea.form-control {
+    min-height: 110px;
+}
